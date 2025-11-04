@@ -3,6 +3,7 @@ import './App.css'
 
 import Navbar from './component/navbar/navbar'
 import AvailabelPlyers from './component/AvailabelPlyers/AvailabelPlyers';
+import Selected from './component/Selected Plyers/Selected';
 
 
 const fetchData = async () => {
@@ -15,9 +16,7 @@ function App() {
   return (
     <>
       <Navbar />
-      <Suspense>
-       
-      </Suspense>
+      <Selected></Selected>
       <Suspense fallback={<span className="loading loading-spinner text-error"></span>}>
          <AvailabelPlyers promiseData={promiseData}></AvailabelPlyers>
       </Suspense>
@@ -26,4 +25,4 @@ function App() {
   )
 }
 
-export default App
+export default App ;
